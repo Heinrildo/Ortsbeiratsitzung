@@ -3,7 +3,7 @@ import re
 import json
 import os
 
-URL = "https://www.pfungstadt.de/buergerservice/amtliche-bekanntmachungen/einladungen/"
+URL = "https://www.pfungstadt.de/buergerservice/amtliche-bekanntmachungen/"
 DATEI = "bekanntmachungen.json"
 
 # Webseite abrufen
