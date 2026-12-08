@@ -22,6 +22,8 @@ links = sorted(set(re.findall(
     re.IGNORECASE
 )))
 
+print("Gefundene Sitzungseinladungen:", len(links))
+
 # Bereits bekannte Einladungen laden
 if os.path.exists(DATEI):
     with open(DATEI, "r", encoding="utf-8") as f:
