@@ -25,7 +25,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Webseite überprüfen
+            - name: Webseite überprüfen
+        env:
+          GMX_EMAIL: ${{ secrets.GMX_EMAIL }}
+          GMX_PASSWORD: ${{ secrets.GMX_PASSWORD }}
+          NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
         run: python monitor.py
 
       - name: Ergebnisse dauerhaft speichern
